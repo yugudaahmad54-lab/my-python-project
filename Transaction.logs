@@ -1,0 +1,42 @@
+2025-09-21 14:46:17,398 - INFO - Function login called args=(<__main__.Bankaccount object at 0x000002353DD85E10>, 'Bustedbabu', '1234'), kwargs={}
+2025-09-21 14:46:17,401 - INFO - Function login returned None
+2025-09-21 14:46:17,401 - INFO - Function deposit called args=(<__main__.Bankaccount object at 0x000002353DD85E10>, 5000000), kwargs={}
+2025-09-21 14:46:17,401 - INFO - Function deposit returned 5303000
+2025-09-21 14:46:17,401 - INFO - Function withdraw called args=(<__main__.Bankaccount object at 0x000002353DD85E10>, 1050000), kwargs={}
+2025-09-21 14:46:17,402 - INFO - Function withdraw returned None
+2025-09-21 14:46:17,403 - INFO - Function view_balance called args=(<__main__.Bankaccount object at 0x000002353DD85E10>,), kwargs={}
+2025-09-21 14:46:17,403 - INFO - Function view_balance returned 4253000
+2025-09-21 14:46:17,404 - INFO - Function login called args=(<__main__.Bankaccount object at 0x000002353DD85E50>, 'Modi', '0987'), kwargs={}
+2025-09-21 14:46:17,404 - INFO - Function login returned None
+2025-09-21 14:46:17,404 - INFO - Function deposit called args=(<__main__.Bankaccount object at 0x000002353DD85E50>, 5000000), kwargs={}
+2025-09-21 14:46:17,405 - INFO - Function deposit returned 5243000
+2025-09-21 14:46:17,405 - INFO - Function withdraw called args=(<__main__.Bankaccount object at 0x000002353DD85E50>, 1050000), kwargs={}
+2025-09-21 14:46:17,406 - INFO - Function withdraw returned None
+2025-09-21 14:46:17,406 - INFO - Function view_balance called args=(<__main__.Bankaccount object at 0x000002353DD85E50>,), kwargs={}
+2025-09-21 14:46:17,407 - INFO - Function view_balance returned 4193000
+2025-09-23 14:52:20,036 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+2025-09-23 17:01:26,169 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\USER\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-09-23 17:01:27,068 - INFO - Function deposit Called with args=(190000,), kwargs={}
+2025-09-23 17:01:27,068 - INFO - Function deposit returned 493000
+2025-09-23 17:01:27,068 - INFO - Function withdraw Called with args=(200000,), kwargs={}
+2025-09-23 17:01:27,069 - INFO - Function withdraw returned 293000
+2025-09-23 17:01:27,069 - INFO - Function view_balance Called with args=(), kwargs={}
+2025-09-23 17:01:27,069 - INFO - Function view_balance returned 293000
+2025-09-23 17:01:44,862 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\USER\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-09-23 17:01:45,761 - INFO - Function deposit Called with args=(190000,), kwargs={}
+2025-09-23 17:01:45,761 - INFO - Function deposit returned 493000
+2025-09-23 17:01:45,761 - INFO - Function withdraw Called with args=(200000,), kwargs={}
+2025-09-23 17:01:45,762 - INFO - Function withdraw returned 293000
+2025-09-23 17:01:45,762 - INFO - Function view_balance Called with args=(), kwargs={}
+2025-09-23 17:01:45,762 - INFO - Function view_balance returned 293000

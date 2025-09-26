@@ -1,0 +1,2 @@
+amount deposited is200000: actual balance: 1200000
+amount withdrawn: 12900 Balance : 1187100
